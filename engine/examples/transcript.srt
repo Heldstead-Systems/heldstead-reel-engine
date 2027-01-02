@@ -1,0 +1,51 @@
+1
+00:00:00,000 --> 00:00:04,000
+An automation system answers the message you missed.
+
+2
+00:00:04,400 --> 00:00:09,000
+It replies in seconds with your prices and your open times.
+
+3
+00:00:09,600 --> 00:00:14,000
+The customer gets an answer before you finish the job.
+
+4
+00:00:15,000 --> 00:00:19,000
+um
+
+5
+00:00:20,000 --> 00:00:25,000
+So the first part is the WhatsApp reply.
+
+6
+00:00:26,000 --> 00:00:31,000
+um
+
+7
+00:00:32,000 --> 00:00:37,000
+So the first part is the WhatsApp reply.
+
+8
+00:00:38,000 --> 00:00:44,000
+The system asks for the area and the date. Then it sends you one alert with the details.
+
+9
+00:00:45,000 --> 00:00:51,000
+Now the price. Automation starts at four thousand five hundred rand once off.
+
+10
+00:00:52,000 --> 00:00:58,000
+Websites start at two thousand five hundred rand.
+
+11
+00:00:59,000 --> 00:01:05,000
+Websites with automation start at seven thousand five hundred rand for bigger brands.
+
+12
+00:01:06,000 --> 00:01:12,000
+SEO starts at two thousand five hundred rand a month.
+
+13
+00:01:13,000 --> 00:01:18,000
+Comment SYSTEM and I will send the details.

@@ -1,0 +1,44 @@
+{
+  "slug": "my-first-reel",
+  "title": "My first reel",
+  "topic": "Automation basics",
+  "hook": {
+    "text": "Your first reel is one small JSON file.",
+    "kicker": "HELDSTEAD SYSTEMS"
+  },
+  "scenes": [
+    {
+      "type": "text",
+      "title": "Write the words",
+      "body": "Change the title and body in this file. Keep the sentences short and clear."
+    },
+    {
+      "type": "flow",
+      "title": "How the engine works",
+      "steps": [
+        {"icon": "doc", "label": "You write the reel file"},
+        {"icon": "check", "label": "Python draws every frame"},
+        {"icon": "bell", "label": "ffmpeg makes a silent MP4"}
+      ]
+    },
+    {
+      "type": "counter",
+      "title": "Scene length in seconds", "from": 0, "to": 4, "suffix": "s",
+      "label": "Four seconds is a good default for one idea."
+    },
+    {
+      "type": "bullets",
+      "title": "Before you post",
+      "items": [
+        "Watch the whole reel once",
+        "Check every price and number",
+        "Add music inside Instagram or Facebook",
+        "Post it yourself, by hand"
+      ]
+    }
+  ],
+  "end": {
+    "headline": "Your next customer should not wait.",
+    "sub": "Automation systems and websites for businesses."
+  }
+}
