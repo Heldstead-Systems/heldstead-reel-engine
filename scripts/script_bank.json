@@ -1,17 +1,2636 @@
 [
-{"slug":"what-an-automation-system-does","title":"What an automation system does","topic":"Automation basics","hook":{"text":"An automation system answers the message you missed at 21:40."},"scenes":[{"type":"text","title":"It answers first.","body":"A customer messages your business. The system replies in seconds, day or night, with your prices, your times and your area."},{"type":"flow","title":"What runs on its own","steps":[{"icon":"chat","label":"Customer sends a WhatsApp"},{"icon":"calendar","label":"Booking slot gets offered"},{"icon":"doc","label":"Invoice goes out"},{"icon":"bell","label":"You get one clear alert"}]},{"type":"bullets","title":"What it does for you","items":["Answers common questions while you work","Takes booking details in one place","Sends invoices without you typing them","Tells you when a real person is needed"]},{"type":"text","title":"You stay in control.","body":"The system handles the first reply and the admin. You still make the call on the work itself."}],"end":{"headline":"More enquiries answered. More jobs booked.","sub":"Automation systems built around how your business already works."}},
-{"slug":"missed-messages-cost-jobs","title":"Missed messages cost jobs","topic":"Automation basics","hook":{"text":"Every missed message is a customer trying the next business."},"scenes":[{"type":"text","title":"The first reply wins","body":"Most people message two or three businesses at once. The one who answers first gets the conversation."},{"type":"flow","title":"Where the reply gets stuck","steps":[{"icon":"chat","label":"Message arrives while you are on a job"},{"icon":"clock","label":"It waits until lunch"},{"icon":"chat","label":"Customer has moved on"}]},{"type":"text","title":"A simple fix","body":"An automation system answers in seconds, collects the details and tells you what needs your attention."},{"type":"bullets","title":"What your system covers","items":["WhatsApp ordering","Bookings and call backs","Invoices after the job","Alerts when something needs you"]}],"end":{"headline":"You do the work. The system handles the first reply."}},
-{"slug":"booking-system-what-it-does","title":"What a booking system does","topic":"Automation basics","hook":{"text":"A booking system should save you the back and forth."},"scenes":[{"type":"text","title":"Less back and forth","body":"No more six message chains to find one open slot. The system shows your open times and takes the booking."},{"type":"flow","title":"How a booking flows","steps":[{"icon":"chat","label":"Customer asks for a time"},{"icon":"calendar","label":"Open slots get offered"},{"icon":"check","label":"Booking confirmed"},{"icon":"bell","label":"You get it on your phone"}]},{"type":"bullets","title":"What you get back","items":["No double bookings","Your calendar in one place","A reminder before the visit","Fewer calls while you work"]}],"end":{"headline":"Let the calendar do the talking."}},
-{"slug":"whatsapp-ordering-system","title":"WhatsApp ordering system","topic":"Automation basics","hook":{"text":"Your customers already use WhatsApp. Your orders can live there too."},"scenes":[{"type":"text","title":"Order without the phone call","body":"A customer sends a message with what they want. The system confirms it, works out the total and passes it to you."},{"type":"flow","title":"One order, start to finish","steps":[{"icon":"chat","label":"Customer sends the order"},{"icon":"doc","label":"System builds the order summary"},{"icon":"rand","label":"Total and payment details go back"},{"icon":"bell","label":"You get the ready order"}]},{"type":"bullets","title":"Good for","items":["Takeaway and home food","Bakers and small shops","Parts and spares","Any repeat order business"]}],"end":{"headline":"Your orders, in one chat thread."}},
-{"slug":"invoice-and-alert-systems","title":"Invoice and alert systems","topic":"Automation basics","hook":{"text":"The admin after the job is where small businesses lose their evenings."},"scenes":[{"type":"text","title":"After the job","body":"You finish the work. Then come the invoice, the follow up and the notes on your phone."},{"type":"flow","title":"The admin, handled","steps":[{"icon":"check","label":"Job marked as done"},{"icon":"doc","label":"Invoice sent by email or WhatsApp"},{"icon":"clock","label":"Reminder goes out on time"},{"icon":"bell","label":"You see what is still unpaid"}]},{"type":"counter","title":"Alerts that reach you","from":0,"to":3,"suffix":" kinds","label":"New enquiry. Payment received. Job not paid on time."},{"type":"bullets","title":"What changes for you","items":["No invoice typing at night","No guessing who still owes you","No quiet jobs forgotten"]}],"end":{"headline":"Finish the job. The admin finishes itself."}},
-{"slug":"signs-you-need-automation","title":"Signs you need automation","topic":"Automation basics","hook":{"text":"Four signs your business has outgrown doing admin by hand."},"scenes":[{"type":"bullets","title":"You might need a system if","items":["You answer the same question ten times a day","Bookings live in your head and on paper","Invoices go out late or not at all","You reply to messages at 22:00"]},{"type":"text","title":"It is not about big software","body":"It is one small system that fits how you already work. You do not need to change your whole business."},{"type":"bars","title":"Where your week goes without a system","caption":"A simple picture, not a promise. Your numbers will differ.","bars":[{"label":"Replying to the same questions","value":6},{"label":"Chasing bookings","value":4},{"label":"Invoices and follow ups","value":3},{"label":"Working on the business","value":1}]}],"end":{"headline":"Start with one thing. Usually the messages."}},
-{"slug":"local-service-three-jobs-line","title":"The local service line","topic":"Local service businesses","hook":{"text":"I sent this line to a mover. This is why.","kicker":"Local service businesses"},"scenes":[{"type":"text","title":"The line","body":"Hi [business], I live here locally. I saw your work online. Could you handle 3 to 5 more jobs a month?"},{"type":"text","title":"Why it works","body":"It is short. It is honest. It asks about their work, not about my services. It fits in one message."},{"type":"flow","title":"What happens next","steps":[{"icon":"chat","label":"They reply yes or ask how"},{"icon":"search","label":"I look at how they get enquiries"},{"icon":"doc","label":"I build a small demo for their business"},{"icon":"check","label":"We talk about a system that fits"}]},{"type":"text","title":"Who I send it to","body":"Movers. Cleaners. Roofers. Tree removal. Boring local businesses that do good work and miss messages."}],"end":{"headline":"If your phone runs your bookings, we should talk.","sub":"Automation for movers, cleaners, roofers and tree removal."}},
-{"slug":"movers-missed-calls","title":"Movers and missed calls","topic":"Local service businesses","hook":{"text":"A mover cannot quote while carrying a couch. The system can."},"scenes":[{"type":"text","title":"The problem with moving day","body":"Most calls come while you are loading, driving or carrying. The caller does not wait. They ring the next mover."},{"type":"flow","title":"For a moving business","steps":[{"icon":"chat","label":"Customer asks for a quote"},{"icon":"doc","label":"System collects rooms, date and area"},{"icon":"bell","label":"You get a ready enquiry"},{"icon":"chat","label":"Customer gets a reply at once"}]},{"type":"bullets","title":"What it can answer for you","items":["Areas you cover","Start prices and how you quote","Open dates","What to do next to book"]}],"end":{"headline":"You move the furniture. The system answers the phone.","sub":"Automation for movers in South Africa and abroad."}},
-{"slug":"cleaners-quote-enquiries","title":"Cleaners and quote enquiries","topic":"Local service businesses","hook":{"text":"A cleaner who answers first gets the quote. It is that simple."},"scenes":[{"type":"text","title":"The quiet cost","body":"One missed enquiry is not just one lost job. It is the same customer every week or month, gone."},{"type":"bullets","title":"Where the time goes","items":["Repeating your rates on every call","Writing out the same quote","Fitting bookings around cleaning","Following up on unpaid invoices"]},{"type":"flow","title":"A small system for cleaners","steps":[{"icon":"chat","label":"Enquiry comes in"},{"icon":"doc","label":"Quote sent from a template"},{"icon":"calendar","label":"Booking placed"},{"icon":"doc","label":"Invoice sent after the clean"}]},{"type":"text","title":"Built around you","body":"Your rates, your areas, your rules. The system only answers what you would answer yourself."}],"end":{"headline":"Clean the homes. Let the system book them."}},
-{"slug":"roofers-and-tree-removal","title":"Roofers and tree removal","topic":"Local service businesses","hook":{"text":"Storm season is quiet until it is not. Then every call matters."},"scenes":[{"type":"text","title":"When the phones light up","body":"After a storm, roofers and tree removal teams get more calls than they can answer. The first reply carries the job."},{"type":"flow","title":"For roofers and tree removal","steps":[{"icon":"chat","label":"Urgent enquiry arrives"},{"icon":"search","label":"System asks for area and photos"},{"icon":"bell","label":"You get an alert with details"},{"icon":"calendar","label":"Site visit gets offered"}]},{"type":"bullets","title":"What the system does","items":["Answers when your hands are full","Sorts urgent from routine","Collects the address and the problem","Sends your quote after the visit"]},{"type":"counter","title":"One system, always on","from":0,"to":24,"suffix":"/7","label":"Your system answers enquiries while you are on the roof or up the tree."}],"end":{"headline":"Beat the next storm with a system that answers."}},
-{"slug":"local-outreach-explained","title":"How I choose who to help","topic":"Local service businesses","hook":{"text":"How I choose who to build a system for."},"scenes":[{"type":"text","title":"Start local","body":"I live in oThongathi. When I build for a local service business, I can see the work and understand the area."},{"type":"bullets","title":"Who gets my message","items":["Movers who answer their own phone","Cleaners with a full schedule","Roofers and tree removal teams","Any local business with good reviews online"]},{"type":"text","title":"The rule","body":"One honest message. No pressure. If they are not interested, I leave them alone."},{"type":"text","title":"The demo comes first","body":"If they say yes, I build a working demo on their own business before I ask for a cent."}],"end":{"headline":"Local business. Local help. Systems that answer."}},
-{"slug":"boring-business-steady-work","title":"Boring businesses, steady work","topic":"Local service businesses","hook":{"text":"Boring businesses are not boring. They just do not post about it."},"scenes":[{"type":"text","title":"The work is steady","body":"Movers, cleaners, roofers and tree removal teams do work people need every month. Their problem is rarely the work."},{"type":"bars","title":"What a service business needs each week","caption":"The numbers are an example. The pattern is common.","bars":[{"label":"New enquiries answered","value":10},{"label":"Quotes sent quickly","value":8},{"label":"Jobs booked in the diary","value":6},{"label":"Invoices paid on time","value":4}]},{"type":"flow","title":"Where a system helps","steps":[{"icon":"chat","label":"Every enquiry gets a reply"},{"icon":"calendar","label":"Bookings land in one place"},{"icon":"doc","label":"Quotes and invoices go out on time"},{"icon":"rand","label":"You see the jobs and the money waiting"}]},{"type":"text","title":"Not fancy. Useful.","body":"You do not need a new app or a call centre. You need a few small things that always happen."}],"end":{"headline":"Steady work deserves steady admin."}},
-{"slug":"demo-before-pitch","title":"Demo before pitch","topic":"Demo first","hook":{"text":"I do not pitch a system. I show one that already works."},"scenes":[{"type":"text","title":"The old way","body":"Most people send a proposal and a price. The owner has to imagine what they are buying."},{"type":"text","title":"My way","body":"I look at the business. Then I build a small working demo with their services, their prices and their area."},{"type":"flow","title":"From demo to deal","steps":[{"icon":"search","label":"I study the business"},{"icon":"doc","label":"I build the demo"},{"icon":"chat","label":"I send a short video of it working"},{"icon":"check","label":"We talk price only if they want it"}]},{"type":"bullets","title":"Why owners prefer it","items":["They see it before they pay","It speaks to their customers","They can test it with one real enquiry","There is nothing to imagine"]}],"end":{"headline":"See it working first. Then decide.","sub":"Message me for a demo built on your business."}},
-{"slug":"what-the-demo-shows","title":"What the demo shows","topic":"Demo first","hook":{"text":"This is what my demo for a moving company looks like."},"scenes":[{"type":"text","title":"Same business, new reply","body":"A customer asks for a quote at 20:15. The demo answers with the movers' own prices and collects the details."},{"type":"flow","title":"Inside the demo","steps":[{"icon":"chat","label":"Customer sends a quote request"},{"icon":"doc","label":"Questions: rooms, date, area"},{"icon":"rand","label":"Price range shown from their rates"},{"icon":"bell","label":"Owner gets the enquiry on WhatsApp"}]},{"type":"text","title":"It uses your words","body":"No generic script. The demo copies your services, your prices and the way you speak to customers."},{"type":"text","title":"Built in one sitting","body":"A demo is small. One clear flow done well beats five half finished features."}],"end":{"headline":"Your business. A working demo. No cost to look."}},
-{"slug":"why-demos-close-deals","title":"Why demos help owners decide","topic":"Demo first","hook":{"text":"A price sounds high until the thing is real."},"scenes":[{"type":"text","title":"Seeing is believing","body":"When a plumber sees a demo replying at 21:00, the question changes. Not what is this. But how soon can it be live."},{"type":"bullets","title":"What a demo removes","items":["Doubt about what it does","Fear of complicated tech","Worry that it is not for their trade","The excuse that it will take months"]},{"type":"counter","title":"Time to see a demo","from":0,"to":1,"suffix":" working flow","label":"One flow is enough to show whether the idea fits your business."},{"type":"text","title":"After the demo","body":"If it fits, we agree on scope and price. If it does not, I say so. A demo is not a trap."}],"end":{"headline":"Ask for a demo, not a quote."}},
-{"slug":"demo-for-your-trade","title":"A demo for your trade","topic":"Demo first","hook":{"text":"Movers, cleaners, roofers, tree removal. A demo suits all of them."},"scenes":[{"type":"bullets","title":"The same system, changed for each trade","items":["Movers: rooms, distance, date","Cleaners: type of clean, size, frequency","Roofers: leak, repair, inspection","Tree removal: tree size, access, safety"]},{"type":"text","title":"What stays the same","body":"The customer sends a message. The system answers, collects the right details and alerts the owner."},{"type":"text","title":"You test it","body":"I send the demo link. You send one real style enquiry. You see exactly what your customer would see."},{"type":"text","title":"No cost to look","body":"The demo is free. You only pay if you decide to go ahead."}],"end":{"headline":"Tell me your trade. I will send a demo.","sub":"Movers, cleaners, roofers, tree removal and more."}}]}
+  {
+    "slug": "what-an-automation-system-does",
+    "title": "What an automation system does",
+    "topic": "Automation basics",
+    "hook": {
+      "text": "An automation system answers the message you missed at 21:40."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "It answers first.",
+        "body": "A customer messages your business. The system replies in seconds, day or night, with your prices, your times and your area."
+      },
+      {
+        "type": "flow",
+        "title": "What runs on its own",
+        "steps": [
+          {
+            "icon": "chat",
+            "label": "Customer sends a WhatsApp"
+          },
+          {
+            "icon": "calendar",
+            "label": "Booking slot gets offered"
+          },
+          {
+            "icon": "doc",
+            "label": "Invoice goes out"
+          },
+          {
+            "icon": "bell",
+            "label": "You get one clear alert"
+          }
+        ]
+      },
+      {
+        "type": "bullets",
+        "title": "What it does for you",
+        "items": [
+          "Answers common questions while you work",
+          "Takes booking details in one place",
+          "Sends invoices without you typing them",
+          "Tells you when a real person is needed"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "You stay in control.",
+        "body": "The system handles the first reply and the admin. You still make the call on the work itself."
+      }
+    ],
+    "end": {
+      "headline": "More enquiries answered. More jobs booked.",
+      "sub": "Automation systems built around how your business already works."
+    }
+  },
+  {
+    "slug": "missed-messages-cost-jobs",
+    "title": "Missed messages cost jobs",
+    "topic": "Automation basics",
+    "hook": {
+      "text": "Every missed message is a customer trying the next business."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "The first reply wins",
+        "body": "Most people message two or three businesses at once. The one who answers first gets the conversation."
+      },
+      {
+        "type": "flow",
+        "title": "Where the reply gets stuck",
+        "steps": [
+          {
+            "icon": "chat",
+            "label": "Message arrives while you are on a job"
+          },
+          {
+            "icon": "clock",
+            "label": "It waits until lunch"
+          },
+          {
+            "icon": "chat",
+            "label": "Customer has moved on"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "A simple fix",
+        "body": "An automation system answers in seconds, collects the details and tells you what needs your attention."
+      },
+      {
+        "type": "bullets",
+        "title": "What your system covers",
+        "items": [
+          "WhatsApp ordering",
+          "Bookings and call backs",
+          "Invoices after the job",
+          "Alerts when something needs you"
+        ]
+      }
+    ],
+    "end": {
+      "headline": "You do the work. The system handles the first reply."
+    }
+  },
+  {
+    "slug": "booking-system-what-it-does",
+    "title": "What a booking system does",
+    "topic": "Automation basics",
+    "hook": {
+      "text": "A booking system should save you the back and forth."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "Less back and forth",
+        "body": "No more six message chains to find one open slot. The system shows your open times and takes the booking."
+      },
+      {
+        "type": "flow",
+        "title": "How a booking flows",
+        "steps": [
+          {
+            "icon": "chat",
+            "label": "Customer asks for a time"
+          },
+          {
+            "icon": "calendar",
+            "label": "Open slots get offered"
+          },
+          {
+            "icon": "check",
+            "label": "Booking confirmed"
+          },
+          {
+            "icon": "bell",
+            "label": "You get it on your phone"
+          }
+        ]
+      },
+      {
+        "type": "bullets",
+        "title": "What you get back",
+        "items": [
+          "No double bookings",
+          "Your calendar in one place",
+          "A reminder before the visit",
+          "Fewer calls while you work"
+        ]
+      }
+    ],
+    "end": {
+      "headline": "Let the calendar do the talking."
+    }
+  },
+  {
+    "slug": "whatsapp-ordering-system",
+    "title": "WhatsApp ordering system",
+    "topic": "Automation basics",
+    "hook": {
+      "text": "Your customers already use WhatsApp. Your orders can live there too."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "Order without the phone call",
+        "body": "A customer sends a message with what they want. The system confirms it, works out the total and passes it to you."
+      },
+      {
+        "type": "flow",
+        "title": "One order, start to finish",
+        "steps": [
+          {
+            "icon": "chat",
+            "label": "Customer sends the order"
+          },
+          {
+            "icon": "doc",
+            "label": "System builds the order summary"
+          },
+          {
+            "icon": "rand",
+            "label": "Total and payment details go back"
+          },
+          {
+            "icon": "bell",
+            "label": "You get the ready order"
+          }
+        ]
+      },
+      {
+        "type": "bullets",
+        "title": "Good for",
+        "items": [
+          "Takeaway and home food",
+          "Bakers and small shops",
+          "Parts and spares",
+          "Any repeat order business"
+        ]
+      }
+    ],
+    "end": {
+      "headline": "Your orders, in one chat thread."
+    }
+  },
+  {
+    "slug": "invoice-and-alert-systems",
+    "title": "Invoice and alert systems",
+    "topic": "Automation basics",
+    "hook": {
+      "text": "The admin after the job is where small businesses lose their evenings."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "After the job",
+        "body": "You finish the work. Then come the invoice, the follow up and the notes on your phone."
+      },
+      {
+        "type": "flow",
+        "title": "The admin, handled",
+        "steps": [
+          {
+            "icon": "check",
+            "label": "Job marked as done"
+          },
+          {
+            "icon": "doc",
+            "label": "Invoice sent by email or WhatsApp"
+          },
+          {
+            "icon": "clock",
+            "label": "Reminder goes out on time"
+          },
+          {
+            "icon": "bell",
+            "label": "You see what is still unpaid"
+          }
+        ]
+      },
+      {
+        "type": "counter",
+        "title": "Alerts that reach you",
+        "from": 0,
+        "to": 3,
+        "suffix": " kinds",
+        "label": "New enquiry. Payment received. Job not paid on time."
+      },
+      {
+        "type": "bullets",
+        "title": "What changes for you",
+        "items": [
+          "No invoice typing at night",
+          "No guessing who still owes you",
+          "No quiet jobs forgotten"
+        ]
+      }
+    ],
+    "end": {
+      "headline": "Finish the job. The admin finishes itself."
+    }
+  },
+  {
+    "slug": "signs-you-need-automation",
+    "title": "Signs you need automation",
+    "topic": "Automation basics",
+    "hook": {
+      "text": "Four signs your business has outgrown doing admin by hand."
+    },
+    "scenes": [
+      {
+        "type": "bullets",
+        "title": "You might need a system if",
+        "items": [
+          "You answer the same question ten times a day",
+          "Bookings live in your head and on paper",
+          "Invoices go out late or not at all",
+          "You reply to messages at 22:00"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "It is not about big software",
+        "body": "It is one small system that fits how you already work. You do not need to change your whole business."
+      },
+      {
+        "type": "bars",
+        "title": "Where your week goes without a system",
+        "caption": "A simple picture, not a promise. Your numbers will differ.",
+        "bars": [
+          {
+            "label": "Replying to the same questions",
+            "value": 6
+          },
+          {
+            "label": "Chasing bookings",
+            "value": 4
+          },
+          {
+            "label": "Invoices and follow ups",
+            "value": 3
+          },
+          {
+            "label": "Working on the business",
+            "value": 1
+          }
+        ]
+      }
+    ],
+    "end": {
+      "headline": "Start with one thing. Usually the messages."
+    }
+  },
+  {
+    "slug": "local-service-three-jobs-line",
+    "title": "The local service line",
+    "topic": "Local service businesses",
+    "hook": {
+      "text": "I sent this line to a mover. This is why.",
+      "kicker": "Local service businesses"
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "The line",
+        "body": "Hi [business], I live here locally. I saw your work online. Could you handle 3 to 5 more jobs a month?"
+      },
+      {
+        "type": "text",
+        "title": "Why it works",
+        "body": "It is short. It is honest. It asks about their work, not about my services. It fits in one message."
+      },
+      {
+        "type": "flow",
+        "title": "What happens next",
+        "steps": [
+          {
+            "icon": "chat",
+            "label": "They reply yes or ask how"
+          },
+          {
+            "icon": "search",
+            "label": "I look at how they get enquiries"
+          },
+          {
+            "icon": "doc",
+            "label": "I build a small demo for their business"
+          },
+          {
+            "icon": "check",
+            "label": "We talk about a system that fits"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Who I send it to",
+        "body": "Movers. Cleaners. Roofers. Tree removal. Boring local businesses that do good work and miss messages."
+      }
+    ],
+    "end": {
+      "headline": "If your phone runs your bookings, we should talk.",
+      "sub": "Automation for movers, cleaners, roofers and tree removal."
+    }
+  },
+  {
+    "slug": "movers-missed-calls",
+    "title": "Movers and missed calls",
+    "topic": "Local service businesses",
+    "hook": {
+      "text": "A mover cannot quote while carrying a couch. The system can."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "The problem with moving day",
+        "body": "Most calls come while you are loading, driving or carrying. The caller does not wait. They ring the next mover."
+      },
+      {
+        "type": "flow",
+        "title": "For a moving business",
+        "steps": [
+          {
+            "icon": "chat",
+            "label": "Customer asks for a quote"
+          },
+          {
+            "icon": "doc",
+            "label": "System collects rooms, date and area"
+          },
+          {
+            "icon": "bell",
+            "label": "You get a ready enquiry"
+          },
+          {
+            "icon": "chat",
+            "label": "Customer gets a reply at once"
+          }
+        ]
+      },
+      {
+        "type": "bullets",
+        "title": "What it can answer for you",
+        "items": [
+          "Areas you cover",
+          "Start prices and how you quote",
+          "Open dates",
+          "What to do next to book"
+        ]
+      }
+    ],
+    "end": {
+      "headline": "You move the furniture. The system answers the phone.",
+      "sub": "Automation for movers in South Africa and abroad."
+    }
+  },
+  {
+    "slug": "cleaners-quote-enquiries",
+    "title": "Cleaners and quote enquiries",
+    "topic": "Local service businesses",
+    "hook": {
+      "text": "A cleaner who answers first gets the quote. It is that simple."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "The quiet cost",
+        "body": "One missed enquiry is not just one lost job. It is the same customer every week or month, gone."
+      },
+      {
+        "type": "bullets",
+        "title": "Where the time goes",
+        "items": [
+          "Repeating your rates on every call",
+          "Writing out the same quote",
+          "Fitting bookings around cleaning",
+          "Following up on unpaid invoices"
+        ]
+      },
+      {
+        "type": "flow",
+        "title": "A small system for cleaners",
+        "steps": [
+          {
+            "icon": "chat",
+            "label": "Enquiry comes in"
+          },
+          {
+            "icon": "doc",
+            "label": "Quote sent from a template"
+          },
+          {
+            "icon": "calendar",
+            "label": "Booking placed"
+          },
+          {
+            "icon": "doc",
+            "label": "Invoice sent after the clean"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Built around you",
+        "body": "Your rates, your areas, your rules. The system only answers what you would answer yourself."
+      }
+    ],
+    "end": {
+      "headline": "Clean the homes. Let the system book them."
+    }
+  },
+  {
+    "slug": "roofers-and-tree-removal",
+    "title": "Roofers and tree removal",
+    "topic": "Local service businesses",
+    "hook": {
+      "text": "Storm season is quiet until it is not. Then every call matters."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "When the phones light up",
+        "body": "After a storm, roofers and tree removal teams get more calls than they can answer. The first reply carries the job."
+      },
+      {
+        "type": "flow",
+        "title": "For roofers and tree removal",
+        "steps": [
+          {
+            "icon": "chat",
+            "label": "Urgent enquiry arrives"
+          },
+          {
+            "icon": "search",
+            "label": "System asks for area and photos"
+          },
+          {
+            "icon": "bell",
+            "label": "You get an alert with details"
+          },
+          {
+            "icon": "calendar",
+            "label": "Site visit gets offered"
+          }
+        ]
+      },
+      {
+        "type": "bullets",
+        "title": "What the system does",
+        "items": [
+          "Answers when your hands are full",
+          "Sorts urgent from routine",
+          "Collects the address and the problem",
+          "Sends your quote after the visit"
+        ]
+      },
+      {
+        "type": "counter",
+        "title": "One system, always on",
+        "from": 0,
+        "to": 24,
+        "suffix": "/7",
+        "label": "Your system answers enquiries while you are on the roof or up the tree."
+      }
+    ],
+    "end": {
+      "headline": "Beat the next storm with a system that answers."
+    }
+  },
+  {
+    "slug": "local-outreach-explained",
+    "title": "How I choose who to help",
+    "topic": "Local service businesses",
+    "hook": {
+      "text": "How I choose who to build a system for."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "Start local",
+        "body": "I live in oThongathi. When I build for a local service business, I can see the work and understand the area."
+      },
+      {
+        "type": "bullets",
+        "title": "Who gets my message",
+        "items": [
+          "Movers who answer their own phone",
+          "Cleaners with a full schedule",
+          "Roofers and tree removal teams",
+          "Any local business with good reviews online"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "The rule",
+        "body": "One honest message. No pressure. If they are not interested, I leave them alone."
+      },
+      {
+        "type": "text",
+        "title": "The demo comes first",
+        "body": "If they say yes, I build a working demo on their own business before I ask for a cent."
+      }
+    ],
+    "end": {
+      "headline": "Local business. Local help. Systems that answer."
+    }
+  },
+  {
+    "slug": "boring-business-steady-work",
+    "title": "Boring businesses, steady work",
+    "topic": "Local service businesses",
+    "hook": {
+      "text": "Boring businesses are not boring. They just do not post about it."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "The work is steady",
+        "body": "Movers, cleaners, roofers and tree removal teams do work people need every month. Their problem is rarely the work."
+      },
+      {
+        "type": "bars",
+        "title": "What a service business needs each week",
+        "caption": "The numbers are an example. The pattern is common.",
+        "bars": [
+          {
+            "label": "New enquiries answered",
+            "value": 10
+          },
+          {
+            "label": "Quotes sent quickly",
+            "value": 8
+          },
+          {
+            "label": "Jobs booked in the diary",
+            "value": 6
+          },
+          {
+            "label": "Invoices paid on time",
+            "value": 4
+          }
+        ]
+      },
+      {
+        "type": "flow",
+        "title": "Where a system helps",
+        "steps": [
+          {
+            "icon": "chat",
+            "label": "Every enquiry gets a reply"
+          },
+          {
+            "icon": "calendar",
+            "label": "Bookings land in one place"
+          },
+          {
+            "icon": "doc",
+            "label": "Quotes and invoices go out on time"
+          },
+          {
+            "icon": "rand",
+            "label": "You see the jobs and the money waiting"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Not fancy. Useful.",
+        "body": "You do not need a new app or a call centre. You need a few small things that always happen."
+      }
+    ],
+    "end": {
+      "headline": "Steady work deserves steady admin."
+    }
+  },
+  {
+    "slug": "demo-before-pitch",
+    "title": "Demo before pitch",
+    "topic": "Demo first",
+    "hook": {
+      "text": "I do not pitch a system. I show one that already works."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "The old way",
+        "body": "Most people send a proposal and a price. The owner has to imagine what they are buying."
+      },
+      {
+        "type": "text",
+        "title": "My way",
+        "body": "I look at the business. Then I build a small working demo with their services, their prices and their area."
+      },
+      {
+        "type": "flow",
+        "title": "From demo to deal",
+        "steps": [
+          {
+            "icon": "search",
+            "label": "I study the business"
+          },
+          {
+            "icon": "doc",
+            "label": "I build the demo"
+          },
+          {
+            "icon": "chat",
+            "label": "I send a short video of it working"
+          },
+          {
+            "icon": "check",
+            "label": "We talk price only if they want it"
+          }
+        ]
+      },
+      {
+        "type": "bullets",
+        "title": "Why owners prefer it",
+        "items": [
+          "They see it before they pay",
+          "It speaks to their customers",
+          "They can test it with one real enquiry",
+          "There is nothing to imagine"
+        ]
+      }
+    ],
+    "end": {
+      "headline": "See it working first. Then decide.",
+      "sub": "Message me for a demo built on your business."
+    }
+  },
+  {
+    "slug": "what-the-demo-shows",
+    "title": "What the demo shows",
+    "topic": "Demo first",
+    "hook": {
+      "text": "This is what my demo for a moving company looks like."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "Same business, new reply",
+        "body": "A customer asks for a quote at 20:15. The demo answers with the movers' own prices and collects the details."
+      },
+      {
+        "type": "flow",
+        "title": "Inside the demo",
+        "steps": [
+          {
+            "icon": "chat",
+            "label": "Customer sends a quote request"
+          },
+          {
+            "icon": "doc",
+            "label": "Questions: rooms, date, area"
+          },
+          {
+            "icon": "rand",
+            "label": "Price range shown from their rates"
+          },
+          {
+            "icon": "bell",
+            "label": "Owner gets the enquiry on WhatsApp"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "It uses your words",
+        "body": "No generic script. The demo copies your services, your prices and the way you speak to customers."
+      },
+      {
+        "type": "text",
+        "title": "Built in one sitting",
+        "body": "A demo is small. One clear flow done well beats five half finished features."
+      }
+    ],
+    "end": {
+      "headline": "Your business. A working demo. No cost to look."
+    }
+  },
+  {
+    "slug": "why-demos-close-deals",
+    "title": "Why demos help owners decide",
+    "topic": "Demo first",
+    "hook": {
+      "text": "A price sounds high until the thing is real."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "Seeing is believing",
+        "body": "When a plumber sees a demo replying at 21:00, the question changes. Not what is this. But how soon can it be live."
+      },
+      {
+        "type": "bullets",
+        "title": "What a demo removes",
+        "items": [
+          "Doubt about what it does",
+          "Fear of complicated tech",
+          "Worry that it is not for their trade",
+          "The excuse that it will take months"
+        ]
+      },
+      {
+        "type": "counter",
+        "title": "Time to see a demo",
+        "from": 0,
+        "to": 1,
+        "suffix": " working flow",
+        "label": "One flow is enough to show whether the idea fits your business."
+      },
+      {
+        "type": "text",
+        "title": "After the demo",
+        "body": "If it fits, we agree on scope and price. If it does not, I say so. A demo is not a trap."
+      }
+    ],
+    "end": {
+      "headline": "Ask for a demo, not a quote."
+    }
+  },
+  {
+    "slug": "demo-for-your-trade",
+    "title": "A demo for your trade",
+    "topic": "Demo first",
+    "hook": {
+      "text": "Movers, cleaners, roofers, tree removal. A demo suits all of them."
+    },
+    "scenes": [
+      {
+        "type": "bullets",
+        "title": "The same system, changed for each trade",
+        "items": [
+          "Movers: rooms, distance, date",
+          "Cleaners: type of clean, size, frequency",
+          "Roofers: leak, repair, inspection",
+          "Tree removal: tree size, access, safety"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "What stays the same",
+        "body": "The customer sends a message. The system answers, collects the right details and alerts the owner."
+      },
+      {
+        "type": "text",
+        "title": "You test it",
+        "body": "I send the demo link. You send one real style enquiry. You see exactly what your customer would see."
+      },
+      {
+        "type": "text",
+        "title": "No cost to look",
+        "body": "The demo is free. You only pay if you decide to go ahead."
+      }
+    ],
+    "end": {
+      "headline": "Tell me your trade. I will send a demo.",
+      "sub": "Movers, cleaners, roofers, tree removal and more."
+    }
+  },
+  {
+    "slug": "price-too-high",
+    "title": "When they say the price is too high",
+    "topic": "Price objections",
+    "hook": {
+      "text": "Is it too expensive, or is it just not clear what you get?"
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "Do not cut your price",
+        "body": "When someone says it is too high, the first answer is not a discount. A discount says the first price was made up."
+      },
+      {
+        "type": "bullets",
+        "title": "Three questions to ask",
+        "items": [
+          "Too high compared to what?",
+          "What would it need to do to pay for itself?",
+          "Which part matters most: replies, bookings or invoices?"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Then narrow the scope",
+        "body": "If the full system is too much right now, start with one flow. Same quality, smaller first step."
+      },
+      {
+        "type": "text",
+        "title": "The price stays",
+        "body": "I would rather delay a project than sell it too cheap and rush it."
+      }
+    ],
+    "end": {
+      "headline": "A fair price for work that works."
+    }
+  },
+  {
+    "slug": "what-you-buy-with-r4500",
+    "title": "What R4,500 pays for",
+    "topic": "Price objections",
+    "hook": {
+      "text": "Here is what R4,500 once off actually pays for."
+    },
+    "scenes": [
+      {
+        "type": "prices",
+        "title": "Automation system, from R4,500 once off",
+        "items": [
+          {
+            "name": "Enquiry flow",
+            "price": "Included",
+            "note": "The first reply and the right questions"
+          },
+          {
+            "name": "Bookings and invoices",
+            "price": "Included",
+            "note": "Built around how you already work"
+          },
+          {
+            "name": "Setup and handover",
+            "price": "Included",
+            "note": "You get it live and know how to use it"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "No monthly lock in",
+        "body": "The automation is built once and belongs to your business. Ongoing SEO or changes are separate and optional."
+      },
+      {
+        "type": "flow",
+        "title": "What R4,500 covers",
+        "steps": [
+          {
+            "icon": "search",
+            "label": "Looking at your current process"
+          },
+          {
+            "icon": "doc",
+            "label": "Building the system"
+          },
+          {
+            "icon": "check",
+            "label": "Testing with you"
+          },
+          {
+            "icon": "bell",
+            "label": "Handover and support at launch"
+          }
+        ]
+      },
+      {
+        "type": "bullets",
+        "title": "What often decides it",
+        "items": [
+          "One missed job can cost more than the build",
+          "It answers in seconds, every day",
+          "It takes the admin off your evenings"
+        ]
+      }
+    ],
+    "end": {
+      "headline": "A once off build. No guesswork.",
+      "sub": "Automation from R4,500 once off."
+    }
+  },
+  {
+    "slug": "cheaper-than-a-missed-job",
+    "title": "Compare the price to a missed job",
+    "topic": "Price objections",
+    "hook": {
+      "text": "Compare the price to a missed job, not to a cheap website."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "The right comparison",
+        "body": "R4,500 sounds like a lot until you put it next to the value of the jobs you already do."
+      },
+      {
+        "type": "counter",
+        "title": "Jobs needed to cover the build",
+        "from": 0,
+        "to": 2,
+        "suffix": " jobs",
+        "label": "Example: at R2,250 average per job, two jobs cover a R4,500 build. Use your own numbers."
+      },
+      {
+        "type": "text",
+        "title": "Do your own sum",
+        "body": "Take your average job value. Divide R4,500 by it. That is how many jobs the system needs to bring back to pay for itself."
+      },
+      {
+        "type": "bullets",
+        "title": "Then decide",
+        "items": [
+          "If the answer is small, the risk is small",
+          "If the answer feels far away, start smaller",
+          "Either way, you decide with your numbers"
+        ]
+      }
+    ],
+    "end": {
+      "headline": "Use your numbers, not my claims."
+    }
+  },
+  {
+    "slug": "why-not-cheaper",
+    "title": "Why I do not make it cheaper",
+    "topic": "Price objections",
+    "hook": {
+      "text": "I can make it cheaper. You will not like how."
+    },
+    "scenes": [
+      {
+        "type": "bullets",
+        "title": "How people make it cheaper",
+        "items": [
+          "Skipping the testing",
+          "Using a template that almost fits",
+          "No handover, so you are stuck",
+          "No support when a message fails"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "What you get instead",
+        "body": "A system built for your business, tested on real examples and handed over with a short walk through."
+      },
+      {
+        "type": "flow",
+        "title": "Where the money goes",
+        "steps": [
+          {
+            "icon": "search",
+            "label": "Understanding your process"
+          },
+          {
+            "icon": "doc",
+            "label": "Building the flows"
+          },
+          {
+            "icon": "check",
+            "label": "Testing the edge cases"
+          },
+          {
+            "icon": "bell",
+            "label": "Launch and handover"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Cheap to buy, costly to run",
+        "body": "A system that drops enquiries costs more than one that never does."
+      }
+    ],
+    "end": {
+      "headline": "Built once. Built properly."
+    }
+  },
+  {
+    "slug": "payment-and-start",
+    "title": "How a project starts",
+    "topic": "Price objections",
+    "hook": {
+      "text": "I do not ask for the full amount before you see progress."
+    },
+    "scenes": [
+      {
+        "type": "flow",
+        "title": "How a project runs",
+        "steps": [
+          {
+            "icon": "chat",
+            "label": "You send a message about your business"
+          },
+          {
+            "icon": "doc",
+            "label": "I send a demo and a clear scope"
+          },
+          {
+            "icon": "check",
+            "label": "We agree the price and start"
+          },
+          {
+            "icon": "rand",
+            "label": "I build, test and hand over"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Scope first",
+        "body": "You know what is included before you pay. No surprise extras halfway through."
+      },
+      {
+        "type": "bullets",
+        "title": "What you can expect",
+        "items": [
+          "A written scope in plain language",
+          "A working demo before you commit",
+          "A launch you can test yourself",
+          "A short walk through at handover"
+        ]
+      }
+    ],
+    "end": {
+      "headline": "Clear scope. Clear price. No surprises.",
+      "sub": "Message me on WhatsApp to start with a demo."
+    }
+  },
+  {
+    "slug": "four-offers-and-prices",
+    "title": "Four offers and prices",
+    "topic": "Offers and prices",
+    "hook": {
+      "text": "Four ways to work with me. Prices on the screen."
+    },
+    "scenes": [
+      {
+        "type": "prices",
+        "title": "What I offer",
+        "items": [
+          {
+            "name": "Automation system",
+            "price": "from R4,500",
+            "note": "Once off. Replies, bookings, invoices",
+            "tag": "Main offer",
+            "featured": true
+          },
+          {
+            "name": "Website with automation",
+            "price": "from R7,500",
+            "note": "For bigger brands that need both"
+          },
+          {
+            "name": "Standalone website",
+            "price": "from R2,500",
+            "note": "A clean site with a way to contact you"
+          },
+          {
+            "name": "SEO",
+            "price": "from R2,500 pm",
+            "note": "Monthly work to get found on Google"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "The main one",
+        "body": "Most businesses start with an automation system. It answers enquiries and takes the admin off your plate."
+      },
+      {
+        "type": "prices",
+        "title": "No website yet?",
+        "items": [
+          {
+            "name": "Basic site with automation",
+            "price": "Free",
+            "note": "For a business with no website at all",
+            "tag": "No site yet",
+            "featured": true
+          },
+          {
+            "name": "Website with automation",
+            "price": "from R7,500",
+            "note": "For bigger brands with more pages and needs"
+          }
+        ]
+      },
+      {
+        "type": "bullets",
+        "title": "Also available",
+        "items": [
+          "Digital marketing as an extra offer",
+          "Small digital products as an extra offer",
+          "Websites with a simple way to accept enquiries"
+        ]
+      }
+    ],
+    "end": {
+      "headline": "Not sure which one fits?",
+      "sub": "Send one message. I will tell you honestly."
+    }
+  },
+  {
+    "slug": "free-basic-site-offer",
+    "title": "Free basic site with automation",
+    "topic": "Offers and prices",
+    "hook": {
+      "text": "No website yet? Your basic site with automation is free."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "The offer",
+        "body": "If your business has no website at all, I build you a basic site with an automation system at no cost."
+      },
+      {
+        "type": "bullets",
+        "title": "What the free basic site includes",
+        "items": [
+          "A clean one page site with your services",
+          "A WhatsApp or enquiry button",
+          "A simple system that replies for you",
+          "Your contact details, clear and clickable"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Why free",
+        "body": "A business with no site cannot show its work. Once the site is live, we both learn whether a bigger build makes sense."
+      },
+      {
+        "type": "text",
+        "title": "What it is not",
+        "body": "It is a basic site, not a custom brand build. If you want more pages and deeper automation, we look at the paid offers."
+      }
+    ],
+    "end": {
+      "headline": "No site yet? Start with the free one.",
+      "sub": "Message me on WhatsApp: wa.me/27624127688"
+    }
+  },
+  {
+    "slug": "website-with-automation",
+    "title": "Website with automation",
+    "topic": "Offers and prices",
+    "hook": {
+      "text": "A website that only looks good is a brochure. This one answers back."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "A site that works",
+        "body": "A website with automation built in shows your work and replies to enquiries while you sleep."
+      },
+      {
+        "type": "flow",
+        "title": "What happens after a visitor arrives",
+        "steps": [
+          {
+            "icon": "search",
+            "label": "Visitor finds your site on Google"
+          },
+          {
+            "icon": "chat",
+            "label": "They send an enquiry or WhatsApp"
+          },
+          {
+            "icon": "calendar",
+            "label": "The system answers and books"
+          },
+          {
+            "icon": "bell",
+            "label": "You get the job details"
+          }
+        ]
+      },
+      {
+        "type": "bars",
+        "title": "Offers built on automation first",
+        "value_prefix": "R",
+        "value_format": "comma",
+        "caption": "Websites with automation start at R7,500 for bigger brands. A free basic site with automation is available if you have no site yet.",
+        "bars": [
+          {
+            "label": "Website with automation",
+            "value": 7500
+          },
+          {
+            "label": "Automation system",
+            "value": 4500
+          },
+          {
+            "label": "Standalone website",
+            "value": 2500
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "For bigger brands",
+        "body": "More pages, more services and a system that follows your process. That is where the R7,500 start makes sense."
+      }
+    ],
+    "end": {
+      "headline": "A site that looks right and replies right."
+    }
+  },
+  {
+    "slug": "standalone-website-r2500",
+    "title": "Standalone website from R2,500",
+    "topic": "Offers and prices",
+    "hook": {
+      "text": "Not ready for automation? Start with a website from R2,500."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "A clean start",
+        "body": "A standalone website gives your business a proper place online. Clear pages, your services, your contact details."
+      },
+      {
+        "type": "bullets",
+        "title": "What is included",
+        "items": [
+          "A simple, fast mobile friendly design",
+          "Your services and areas",
+          "A clear way to call or WhatsApp",
+          "Search basics set up correctly"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Add automation later",
+        "body": "When you are ready, the automation can be added to the site. Nothing is wasted."
+      },
+      {
+        "type": "text",
+        "title": "Honest about limits",
+        "body": "A standalone site shows your work. It does not reply to enquiries for you. That is what the automation offer is for."
+      }
+    ],
+    "end": {
+      "headline": "From R2,500 once off.",
+      "sub": "Standalone websites from R2,500."
+    }
+  },
+  {
+    "slug": "seo-r2500-a-month",
+    "title": "SEO from R2,500 a month",
+    "topic": "Offers and prices",
+    "hook": {
+      "text": "SEO is not a magic switch. It is monthly work."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "What SEO is",
+        "body": "SEO means helping your business show up on Google when someone searches for your service in your area."
+      },
+      {
+        "type": "flow",
+        "title": "What the monthly work looks like",
+        "steps": [
+          {
+            "icon": "search",
+            "label": "Checking the words customers use"
+          },
+          {
+            "icon": "globe",
+            "label": "Improving your site and pages"
+          },
+          {
+            "icon": "doc",
+            "label": "Fixing titles, descriptions and speed"
+          },
+          {
+            "icon": "clock",
+            "label": "Reviewing what moved month to month"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "From R2,500 a month",
+        "body": "A simple monthly plan for small businesses. No long promises about page one."
+      },
+      {
+        "type": "text",
+        "title": "SEO and ads are extras",
+        "body": "SEO, digital marketing and small digital products are extra offers. They sit next to the main automation and website work."
+      }
+    ],
+    "end": {
+      "headline": "Found on Google, then answered by your system.",
+      "sub": "SEO from R2,500 a month."
+    }
+  },
+  {
+    "slug": "automation-or-website",
+    "title": "Automation or website?",
+    "topic": "Offers and prices",
+    "hook": {
+      "text": "Automation or website? Pick the one that fixes your biggest leak."
+    },
+    "scenes": [
+      {
+        "type": "flow",
+        "title": "Choose by what is costing you",
+        "steps": [
+          {
+            "icon": "chat",
+            "label": "Losing enquiries while you work? Start with automation"
+          },
+          {
+            "icon": "calendar",
+            "label": "Bookings slip through? Start with automation"
+          },
+          {
+            "icon": "globe",
+            "label": "No website at all? Start with the free basic site"
+          },
+          {
+            "icon": "search",
+            "label": "Have a site but no enquiries? Website with automation or SEO"
+          }
+        ]
+      },
+      {
+        "type": "prices",
+        "title": "The four offers at a glance",
+        "items": [
+          {
+            "name": "Automation system",
+            "price": "from R4,500",
+            "note": "Once off"
+          },
+          {
+            "name": "Website with automation",
+            "price": "from R7,500",
+            "note": "For bigger brands"
+          },
+          {
+            "name": "Standalone website",
+            "price": "from R2,500",
+            "note": "Once off"
+          },
+          {
+            "name": "SEO",
+            "price": "from R2,500 pm",
+            "note": "Monthly"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Still not sure?",
+        "body": "Send me one message about your business. I will point you to the smallest thing that helps most."
+      }
+    ],
+    "end": {
+      "headline": "One honest answer. No pressure.",
+      "sub": "WhatsApp wa.me/27624127688"
+    }
+  },
+  {
+    "slug": "what-a-small-business-site-needs",
+    "title": "What a small business website needs",
+    "topic": "Websites",
+    "hook": {
+      "text": "A small business website needs five things. Not fifty."
+    },
+    "scenes": [
+      {
+        "type": "bullets",
+        "title": "The five things that matter",
+        "items": [
+          "What you do, in one clear line",
+          "Proof of your work you can show",
+          "A way to contact you in one tap",
+          "Your service areas",
+          "Pages that load fast on a phone"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "What to leave out",
+        "body": "Pop ups, stock photos of people who do not work for you, and long paragraphs nobody reads."
+      },
+      {
+        "type": "text",
+        "title": "Then add the system",
+        "body": "Once the site is clear, automation turns visitors into answered enquiries instead of silent page views."
+      }
+    ],
+    "end": {
+      "headline": "Simple site. Clear next step."
+    }
+  },
+  {
+    "slug": "digital-marketing-extra",
+    "title": "Digital marketing as the extra step",
+    "topic": "SEO and digital marketing",
+    "hook": {
+      "text": "Digital marketing is the extra step after your system works."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "Order matters",
+        "body": "First fix how enquiries are answered. Then bring more people in. More traffic to a slow reply is a waste."
+      },
+      {
+        "type": "flow",
+        "title": "A simple order",
+        "steps": [
+          {
+            "icon": "chat",
+            "label": "Answer every enquiry"
+          },
+          {
+            "icon": "check",
+            "label": "Book the job"
+          },
+          {
+            "icon": "globe",
+            "label": "Get found online"
+          },
+          {
+            "icon": "search",
+            "label": "Improve what works"
+          }
+        ]
+      },
+      {
+        "type": "bullets",
+        "title": "Extra offers",
+        "items": [
+          "SEO from R2,500 a month",
+          "Digital marketing for local services",
+          "Small digital products for specific jobs"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "No hype",
+        "body": "I do not promise page one or overnight growth. I do work I can measure and explain."
+      }
+    ],
+    "end": {
+      "headline": "Answer first. Then get found."
+    }
+  },
+  {
+    "slug": "small-digital-products",
+    "title": "Sometimes start with a small product",
+    "topic": "SEO and digital marketing",
+    "hook": {
+      "text": "Sometimes the answer is a small product, not a big system."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "Small products",
+        "body": "A simple calculator, a quote form or a booking page can solve one clear problem without a full build."
+      },
+      {
+        "type": "bullets",
+        "title": "Examples",
+        "items": [
+          "A quote calculator for movers",
+          "A cleaning price estimate form",
+          "A booking page for one service",
+          "A simple order form for repeat items"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Where it fits",
+        "body": "Small digital products are an extra offer. They are useful when one task needs a quick, neat fix."
+      },
+      {
+        "type": "text",
+        "title": "Built by hand in code",
+        "body": "Like these reels, small tools can be built quickly and kept simple."
+      }
+    ],
+    "end": {
+      "headline": "Start small if small is enough."
+    }
+  },
+  {
+    "slug": "how-i-build-without-filming",
+    "title": "I draw my reels in code",
+    "topic": "How I work",
+    "hook": {
+      "text": "I do not film. I do not use stock footage. I draw my reels in code."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "Drawn, not filmed",
+        "body": "Every shape, bar and number you see was drawn by a script. No camera, no editing app, no stock clips."
+      },
+      {
+        "type": "flow",
+        "title": "How a reel is made",
+        "steps": [
+          {
+            "icon": "doc",
+            "label": "I write the idea as text"
+          },
+          {
+            "icon": "check",
+            "label": "A script draws each scene"
+          },
+          {
+            "icon": "clock",
+            "label": "It becomes a silent video"
+          },
+          {
+            "icon": "bell",
+            "label": "I add music inside Instagram"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Why it matters for you",
+        "body": "The same habit builds your system. Small pieces, written clearly, built exactly as planned."
+      },
+      {
+        "type": "text",
+        "title": "No credits, no subscriptions",
+        "body": "Free tools, free fonts, my own machine. The work belongs to the business."
+      }
+    ],
+    "end": {
+      "headline": "Built in code. Built to answer."
+    }
+  },
+  {
+    "slug": "one-flow-first",
+    "title": "Fix one flow first",
+    "topic": "How I work",
+    "hook": {
+      "text": "Do not automate everything. Fix the flow that loses you the most."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "Pick one leak",
+        "body": "Missed messages. Late invoices. Bookings in your head. Choose the one that costs you most."
+      },
+      {
+        "type": "bullets",
+        "title": "A good first flow",
+        "items": [
+          "One customer action, like asking for a price",
+          "One clear reply from your system",
+          "One alert that reaches you",
+          "One place where nothing gets lost"
+        ]
+      },
+      {
+        "type": "counter",
+        "title": "Start small",
+        "from": 0,
+        "to": 1,
+        "suffix": " flow",
+        "label": "One working flow is worth more than five half built ones."
+      },
+      {
+        "type": "text",
+        "title": "Then grow",
+        "body": "Once the first flow works, add the next. Slow steps, tested properly."
+      }
+    ],
+    "end": {
+      "headline": "One flow. Then the next.",
+      "sub": "Automation systems from R4,500 once off."
+    }
+  },
+  {
+    "slug": "seven-features-you-are-paying-monthly-for",
+    "title": "7 features you are paying monthly for",
+    "topic": "Offers and prices",
+    "hook": {
+      "text": "7 features you are paying monthly for. Most of them can live in one system you own."
+    },
+    "scenes": [
+      {
+        "type": "bullets",
+        "title": "What you pay monthly for",
+        "items": [
+          "Referral requests",
+          "Old lead wake up messages",
+          "Client reports",
+          "Testimonial requests",
+          "Call notes"
+        ]
+      },
+      {
+        "type": "bullets",
+        "title": "And two more",
+        "items": [
+          "Support tickets",
+          "Invoice reminders"
+        ]
+      },
+      {
+        "type": "flow",
+        "title": "Same job, tools you own",
+        "steps": [
+          {
+            "icon": "person",
+            "label": "Customer details saved once"
+          },
+          {
+            "icon": "bell",
+            "label": "System sends the reminder"
+          },
+          {
+            "icon": "doc",
+            "label": "The report builds itself"
+          },
+          {
+            "icon": "check",
+            "label": "You get one clear alert"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "You own the build",
+        "body": "I build the same features with tools the business owns. You pay once for the build. The tools stay yours."
+      }
+    ],
+    "end": {
+      "headline": "Own the system, not another subscription.",
+      "sub": "Automation systems from R4,500 once off.",
+      "cta": "Comment SYSTEM"
+    }
+  },
+  {
+    "slug": "where-agency-money-really-comes-from",
+    "title": "Where agency money really comes from",
+    "topic": "Offers and prices",
+    "hook": {
+      "text": "Where the money really comes from in an agency, and why the first sale is small on purpose."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "The first sale is a website",
+        "body": "A website build brings the first sale. It is small on purpose. It proves the work and opens the door. Standalone websites start at R2,500."
+      },
+      {
+        "type": "bullets",
+        "title": "What brings the monthly money",
+        "items": [
+          "Chatbots",
+          "Review management",
+          "Missed call answering",
+          "SEO"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Missed calls, answered by message",
+        "body": "When a call is missed, the system sends a WhatsApp reply at once. I work on WhatsApp and email only. No phone calls."
+      },
+      {
+        "type": "prices",
+        "title": "The pattern, in prices",
+        "items": [
+          {
+            "name": "Website build",
+            "price": "From R2,500",
+            "note": "The first sale"
+          },
+          {
+            "name": "Website with automation",
+            "price": "From R7,500",
+            "note": "Bigger brands"
+          },
+          {
+            "name": "SEO",
+            "price": "R2,500 a month",
+            "note": "Monthly work"
+          },
+          {
+            "name": "Automation system",
+            "price": "From R4,500",
+            "note": "Once off build",
+            "featured": true
+          }
+        ]
+      }
+    ],
+    "end": {
+      "headline": "Small first sale. Steady monthly work.",
+      "sub": "Websites from R2,500. Automation from R4,500 once off. SEO from R2,500 a month.",
+      "cta": "Comment SYSTEM"
+    }
+  },
+  {
+    "slug": "missed-message-at-2140",
+    "title": "The message at 21:40",
+    "topic": "Automation basics",
+    "hook": {
+      "text": "At 21:40 a customer sends a WhatsApp. Who answers it?"
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "Nobody is at the desk",
+        "body": "You are done for the day. The message sits there. By morning the customer has asked someone else."
+      },
+      {
+        "type": "flow",
+        "title": "What the system does at 21:40",
+        "steps": [
+          {
+            "icon": "chat",
+            "label": "Customer sends a message"
+          },
+          {
+            "icon": "clock",
+            "label": "System replies at once"
+          },
+          {
+            "icon": "doc",
+            "label": "It asks for area and date"
+          },
+          {
+            "icon": "bell",
+            "label": "You get one alert in the morning"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Your words, your rules",
+        "body": "The reply uses your prices, your areas and your times. It only says what you would say."
+      },
+      {
+        "type": "text",
+        "title": "You still make the call",
+        "body": "The system handles the first reply and the detail. You decide on the job."
+      }
+    ],
+    "end": {
+      "headline": "The first reply should not wait until morning.",
+      "sub": "Automation systems from R4,500 once off.",
+      "cta": "Comment SYSTEM"
+    }
+  },
+  {
+    "slug": "quote-that-takes-three-days",
+    "title": "The quote that takes three days",
+    "topic": "Local service businesses",
+    "hook": {
+      "text": "A quote that takes three days usually gets no answer."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "The slow quote",
+        "body": "You get the details on Monday. You send the price on Thursday. By then the customer has moved on."
+      },
+      {
+        "type": "flow",
+        "title": "A quote out the same day",
+        "steps": [
+          {
+            "icon": "chat",
+            "label": "Customer asks for a price"
+          },
+          {
+            "icon": "doc",
+            "label": "System collects the details"
+          },
+          {
+            "icon": "rand",
+            "label": "Price comes from your template"
+          },
+          {
+            "icon": "bell",
+            "label": "Customer gets it, you get a copy"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Your price, your rules",
+        "body": "You set the template. The system fills in the area, the date and the job. You can change any price before it goes."
+      },
+      {
+        "type": "bullets",
+        "title": "What it needs from you",
+        "items": [
+          "Your price list",
+          "Your areas",
+          "Your rules for a callout",
+          "One place to check the quotes"
+        ]
+      }
+    ],
+    "end": {
+      "headline": "Send the quote while they still care.",
+      "sub": "Automation for movers, cleaners, roofers and tree removal.",
+      "cta": "Comment SYSTEM"
+    }
+  },
+  {
+    "slug": "same-question-ten-times",
+    "title": "The question you answer ten times",
+    "topic": "Automation basics",
+    "hook": {
+      "text": "You answer the same question ten times a day. The system can answer it once."
+    },
+    "scenes": [
+      {
+        "type": "bullets",
+        "title": "The questions that repeat",
+        "items": [
+          "What do you charge?",
+          "Which areas do you cover?",
+          "When can you come?",
+          "Do you bring your own tools?"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Write it once",
+        "body": "You put your answers in one place. The system sends the right answer when the question comes up."
+      },
+      {
+        "type": "text",
+        "title": "It hands over when needed",
+        "body": "A price for a real job goes to you. The system only answers the common questions."
+      },
+      {
+        "type": "counter",
+        "title": "One answer, sent all day",
+        "from": 0,
+        "to": 24,
+        "suffix": "/7",
+        "label": "The same clear answer at any hour, without you typing it again."
+      }
+    ],
+    "end": {
+      "headline": "Stop typing the same answer.",
+      "sub": "Automation systems from R4,500 once off.",
+      "cta": "Comment SYSTEM"
+    }
+  },
+  {
+    "slug": "booking-that-double-books",
+    "title": "The booking that double-books",
+    "topic": "Automation basics",
+    "hook": {
+      "text": "A booking that double-books costs you a customer and a morning."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "Two customers, one slot",
+        "body": "It happens when the calendar lives in your head and on paper. Someone gets the same time twice."
+      },
+      {
+        "type": "flow",
+        "title": "One calendar, one booking",
+        "steps": [
+          {
+            "icon": "chat",
+            "label": "Customer asks for a time"
+          },
+          {
+            "icon": "calendar",
+            "label": "System shows open slots"
+          },
+          {
+            "icon": "check",
+            "label": "Slot is held at once"
+          },
+          {
+            "icon": "bell",
+            "label": "Both sides get a confirmation"
+          }
+        ]
+      },
+      {
+        "type": "bullets",
+        "title": "What you stop doing",
+        "items": [
+          "Checking the diary by hand",
+          "Sending times back and forth",
+          "Fixing double bookings",
+          "Ringing the second customer to move"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Built around your week",
+        "body": "You set the hours, the travel time and the breaks. The system only offers what is really open."
+      }
+    ],
+    "end": {
+      "headline": "One slot. One booking.",
+      "sub": "Automation systems from R4,500 once off.",
+      "cta": "Comment SYSTEM"
+    }
+  },
+  {
+    "slug": "invoice-that-goes-out-late",
+    "title": "The invoice that goes out late",
+    "topic": "Automation basics",
+    "hook": {
+      "text": "The invoice that goes out late is the one you wait to be paid for."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "The invoice waits for you",
+        "body": "You finish the job and drive home. The invoice is still on your list for tomorrow."
+      },
+      {
+        "type": "flow",
+        "title": "Invoice out the same day",
+        "steps": [
+          {
+            "icon": "check",
+            "label": "Job marked as done"
+          },
+          {
+            "icon": "doc",
+            "label": "Invoice sent by WhatsApp or email"
+          },
+          {
+            "icon": "clock",
+            "label": "Reminder goes out on time"
+          },
+          {
+            "icon": "bell",
+            "label": "You see what is still unpaid"
+          }
+        ]
+      },
+      {
+        "type": "bullets",
+        "title": "What changes",
+        "items": [
+          "No invoice typing at night",
+          "No job forgotten",
+          "No guessing who still owes you",
+          "A clear list of unpaid jobs"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "You keep the final call",
+        "body": "Easy people and regulars can be chased by the system. The hard ones come to you."
+      }
+    ],
+    "end": {
+      "headline": "Finish the job. The invoice goes out.",
+      "sub": "Automation systems from R4,500 once off.",
+      "cta": "Comment SYSTEM"
+    }
+  },
+  {
+    "slug": "follow-up-nobody-sends",
+    "title": "The follow-up nobody sends",
+    "topic": "Automation basics",
+    "hook": {
+      "text": "The follow-up nobody sends is where quiet jobs go to die."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "The quiet quote",
+        "body": "A customer asks for a price. They say they will think about it. Nobody follows up. The quote goes cold."
+      },
+      {
+        "type": "flow",
+        "title": "A simple follow-up",
+        "steps": [
+          {
+            "icon": "clock",
+            "label": "Two days pass"
+          },
+          {
+            "icon": "chat",
+            "label": "System sends a short reminder"
+          },
+          {
+            "icon": "chat",
+            "label": "Customer replies or says no"
+          },
+          {
+            "icon": "bell",
+            "label": "You step in only when they are keen"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "One reminder, not a chase",
+        "body": "You decide the wording and the time. One polite message is enough. If they say no, the system stops."
+      },
+      {
+        "type": "bullets",
+        "title": "Good to follow up on",
+        "items": [
+          "Quotes not answered",
+          "Bookings not confirmed",
+          "Jobs not paid",
+          "Old customers due for a service"
+        ]
+      }
+    ],
+    "end": {
+      "headline": "One polite follow-up beats a cold quote.",
+      "sub": "Automation systems from R4,500 once off.",
+      "cta": "Comment SYSTEM"
+    }
+  },
+  {
+    "slug": "review-nobody-asks-for",
+    "title": "The review nobody asks for",
+    "topic": "Local service businesses",
+    "hook": {
+      "text": "The review nobody asks for never gets written."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "Happy customer, no review",
+        "body": "You did good work. The customer is happy. Nobody asks for a review, so the next customer sees nothing."
+      },
+      {
+        "type": "flow",
+        "title": "Ask at the right moment",
+        "steps": [
+          {
+            "icon": "check",
+            "label": "Job marked as done"
+          },
+          {
+            "icon": "chat",
+            "label": "System sends a short thank you"
+          },
+          {
+            "icon": "search",
+            "label": "Customer leaves a review"
+          },
+          {
+            "icon": "doc",
+            "label": "Review is saved on your page"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "One honest ask",
+        "body": "The message asks for an honest review. It does not offer a reward. It does not write the review for them."
+      },
+      {
+        "type": "text",
+        "title": "What it does for you",
+        "body": "New customers see real work from real people. That is trust you earned, shown where people look."
+      }
+    ],
+    "end": {
+      "headline": "Ask while the work is fresh.",
+      "sub": "Automation for local service businesses.",
+      "cta": "Comment SYSTEM"
+    }
+  },
+  {
+    "slug": "old-lead-from-90-days-ago",
+    "title": "The old lead from 90 days ago",
+    "topic": "Automation basics",
+    "hook": {
+      "text": "An old lead from 90 days ago is still a lead."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "The list you already have",
+        "body": "People who asked for a price and never booked. They are in your phone and your inbox."
+      },
+      {
+        "type": "flow",
+        "title": "Wake up old leads",
+        "steps": [
+          {
+            "icon": "search",
+            "label": "Old enquiry found"
+          },
+          {
+            "icon": "chat",
+            "label": "Short message goes out"
+          },
+          {
+            "icon": "chat",
+            "label": "Customer replies"
+          },
+          {
+            "icon": "calendar",
+            "label": "New booking placed"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Quiet, not pushy",
+        "body": "One useful message. A new service, a quiet month, a slot that opened. No pressure and no spam."
+      },
+      {
+        "type": "bullets",
+        "title": "Who to start with",
+        "items": [
+          "Quotes from the last 90 days",
+          "Customers who moved away",
+          "People who asked about a service you added",
+          "Regulars due again soon"
+        ]
+      }
+    ],
+    "end": {
+      "headline": "Your next job may already be in your phone.",
+      "sub": "Automation systems from R4,500 once off.",
+      "cta": "Comment SYSTEM"
+    }
+  },
+  {
+    "slug": "support-email-in-the-inbox",
+    "title": "The support email in the inbox",
+    "topic": "Automation basics",
+    "hook": {
+      "text": "A support email that sits in an inbox turns into a lost customer."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "The email nobody saw",
+        "body": "A customer has a problem after the job. They send an email. It lands under five others and waits."
+      },
+      {
+        "type": "flow",
+        "title": "Every email gets a first reply",
+        "steps": [
+          {
+            "icon": "mail",
+            "label": "Support email arrives"
+          },
+          {
+            "icon": "check",
+            "label": "System logs it with a number"
+          },
+          {
+            "icon": "chat",
+            "label": "Customer gets a first reply"
+          },
+          {
+            "icon": "bell",
+            "label": "Right person gets an alert"
+          }
+        ]
+      },
+      {
+        "type": "bullets",
+        "title": "What the system does",
+        "items": [
+          "Sends a first reply at once",
+          "Saves the email in one list",
+          "Sorts new from old",
+          "Alerts you when one waits too long"
+        ]
+      },
+      {
+        "type": "counter",
+        "title": "One list, nothing lost",
+        "from": 0,
+        "to": 1,
+        "suffix": " inbox",
+        "label": "Support emails in one place, with a number and an owner."
+      }
+    ],
+    "end": {
+      "headline": "Every support email gets an answer.",
+      "sub": "Automation systems from R4,500 once off.",
+      "cta": "Comment SYSTEM"
+    }
+  },
+  {
+    "slug": "pop-up-that-asks-two-questions",
+    "title": "The pop-up that asks two questions",
+    "topic": "Websites",
+    "hook": {
+      "text": "A pop-up that asks two questions gets more answers than a long form."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "Keep it short",
+        "body": "A visitor is on your site. Ask for one thing they want to do. Two short questions beat a page of fields."
+      },
+      {
+        "type": "flow",
+        "title": "From click to reply",
+        "steps": [
+          {
+            "icon": "globe",
+            "label": "Visitor opens your site"
+          },
+          {
+            "icon": "chat",
+            "label": "Two quick questions"
+          },
+          {
+            "icon": "check",
+            "label": "Enquiry sent to your WhatsApp"
+          },
+          {
+            "icon": "bell",
+            "label": "You get the details"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "What to ask",
+        "body": "The job. The area. That is enough to start. The system asks for the rest only if it needs to."
+      },
+      {
+        "type": "text",
+        "title": "Works on a phone",
+        "body": "Most people visit on a phone. The pop-up is big enough to read and short enough to finish."
+      }
+    ],
+    "end": {
+      "headline": "Two questions. One clear enquiry.",
+      "sub": "Websites from R2,500. With automation, from R7,500.",
+      "cta": "Comment SYSTEM"
+    }
+  },
+  {
+    "slug": "website-that-loads-slowly",
+    "title": "The website that loads slowly",
+    "topic": "Websites",
+    "hook": {
+      "text": "A website that loads slowly loses the visitor before they see your work."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "The first few seconds",
+        "body": "A customer taps your link. They wait. The page is still white. They go back and tap the next business."
+      },
+      {
+        "type": "bullets",
+        "title": "What slows a site down",
+        "items": [
+          "Large photos that were not resized",
+          "Too many plug-ins",
+          "Cheap shared hosting",
+          "A theme full of things you do not use"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Small and fast",
+        "body": "I build a light site with the photos you need, in the sizes a phone can load quickly."
+      },
+      {
+        "type": "text",
+        "title": "Test it yourself",
+        "body": "Open your site on your phone, on mobile data, not on office Wi-Fi. If it feels slow to you, it is slow for them."
+      }
+    ],
+    "end": {
+      "headline": "Fast on a phone. Clear about the work.",
+      "sub": "Standalone websites from R2,500.",
+      "cta": "Comment SYSTEM"
+    }
+  },
+  {
+    "slug": "whatsapp-order-lost-in-chat",
+    "title": "The WhatsApp order lost in a chat",
+    "topic": "Automation basics",
+    "hook": {
+      "text": "A WhatsApp order that gets lost in a chat is a sale you already had."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "The order in the scroll",
+        "body": "A customer sends what they want. The chat fills up. The order sits between a greeting and a photo."
+      },
+      {
+        "type": "flow",
+        "title": "One order, start to finish",
+        "steps": [
+          {
+            "icon": "chat",
+            "label": "Customer sends the order"
+          },
+          {
+            "icon": "doc",
+            "label": "System builds the order summary"
+          },
+          {
+            "icon": "rand",
+            "label": "Total and details go back"
+          },
+          {
+            "icon": "bell",
+            "label": "You get the ready order"
+          }
+        ]
+      },
+      {
+        "type": "bullets",
+        "title": "Good for",
+        "items": [
+          "Takeaway and home food",
+          "Bakers and small shops",
+          "Parts and spares",
+          "Repeat orders"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "No new app to learn",
+        "body": "The customer stays on WhatsApp. The system does the writing and the adding up behind it."
+      }
+    ],
+    "end": {
+      "headline": "Every order in one list.",
+      "sub": "Automation systems from R4,500 once off.",
+      "cta": "Comment SYSTEM"
+    }
+  },
+  {
+    "slug": "report-the-client-never-gets",
+    "title": "The report the client never gets",
+    "topic": "Automation basics",
+    "hook": {
+      "text": "The report your client never gets is the one that keeps them paying."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "The monthly report",
+        "body": "A client wants to see what the work did. Nobody has time to build the report. It never goes out."
+      },
+      {
+        "type": "flow",
+        "title": "A report that builds itself",
+        "steps": [
+          {
+            "icon": "check",
+            "label": "Work is logged as it happens"
+          },
+          {
+            "icon": "doc",
+            "label": "Numbers are added up"
+          },
+          {
+            "icon": "mail",
+            "label": "Report goes out on the same date"
+          },
+          {
+            "icon": "bell",
+            "label": "You see a copy"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Plain numbers",
+        "body": "What was done. What is next. No filler. The client sees the work on time, every month."
+      },
+      {
+        "type": "counter",
+        "title": "One date, every month",
+        "from": 0,
+        "to": 12,
+        "suffix": " reports",
+        "label": "A plain report sent on time, built from the work you already record."
+      }
+    ],
+    "end": {
+      "headline": "Send the report on time, every time.",
+      "sub": "Automation systems from R4,500 once off.",
+      "cta": "Comment SYSTEM"
+    }
+  },
+  {
+    "slug": "testimonial-no-one-records",
+    "title": "The testimonial no one records",
+    "topic": "Local service businesses",
+    "hook": {
+      "text": "A testimonial nobody records is a compliment that disappears."
+    },
+    "scenes": [
+      {
+        "type": "text",
+        "title": "The kind words",
+        "body": "A customer says thank you on a call or in a chat. You smile and move on. The words are gone."
+      },
+      {
+        "type": "flow",
+        "title": "Save the words",
+        "steps": [
+          {
+            "icon": "chat",
+            "label": "Customer says thanks"
+          },
+          {
+            "icon": "check",
+            "label": "System asks to use the words"
+          },
+          {
+            "icon": "doc",
+            "label": "Testimonial is saved"
+          },
+          {
+            "icon": "globe",
+            "label": "It goes on your page or profile"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Ask, then ask again",
+        "body": "The system asks for permission to use the words. Nothing goes on your page without a yes."
+      },
+      {
+        "type": "text",
+        "title": "Real words only",
+        "body": "No made up reviews. No stock quotes. Only what a real customer said, with their permission."
+      }
+    ],
+    "end": {
+      "headline": "Save the compliments. Ask first.",
+      "sub": "Automation for local service businesses.",
+      "cta": "Comment SYSTEM"
+    }
+  },
+  {
+    "slug": "five-software-bills",
+    "title": "Five software bills a small business pays",
+    "topic": "Offers and prices",
+    "hook": {
+      "text": "Five software bills a small business pays, and the system that can replace them."
+    },
+    "scenes": [
+      {
+        "type": "bullets",
+        "title": "Bills a small business pays",
+        "items": [
+          "Booking app",
+          "Invoice app",
+          "Email marketing tool",
+          "Form builder",
+          "Report tool"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "One system, tools you own",
+        "body": "I build the same jobs into one automation system with tools the business owns. You pay once for the build."
+      },
+      {
+        "type": "flow",
+        "title": "What one system covers",
+        "steps": [
+          {
+            "icon": "calendar",
+            "label": "Bookings"
+          },
+          {
+            "icon": "doc",
+            "label": "Invoices"
+          },
+          {
+            "icon": "chat",
+            "label": "Messages"
+          },
+          {
+            "icon": "mail",
+            "label": "Follow-ups"
+          }
+        ]
+      },
+      {
+        "type": "prices",
+        "title": "What it costs",
+        "items": [
+          {
+            "name": "Automation system",
+            "price": "From R4,500",
+            "note": "Once off build",
+            "featured": true
+          },
+          {
+            "name": "Website with automation",
+            "price": "From R7,500",
+            "note": "Bigger brands"
+          },
+          {
+            "name": "SEO",
+            "price": "R2,500 a month",
+            "note": "Monthly work"
+          }
+        ]
+      }
+    ],
+    "end": {
+      "headline": "Fewer bills. One system you own.",
+      "sub": "Automation systems from R4,500 once off.",
+      "cta": "Comment SYSTEM"
+    }
+  },
+  {
+    "slug": "automation-system-in-one-day",
+    "title": "What an automation system does in one day",
+    "topic": "Automation basics",
+    "hook": {
+      "text": "What an automation system does in one day."
+    },
+    "scenes": [
+      {
+        "type": "flow",
+        "title": "From morning to night",
+        "steps": [
+          {
+            "icon": "chat",
+            "label": "06:30 A message arrives"
+          },
+          {
+            "icon": "bell",
+            "label": "System answers and logs it"
+          },
+          {
+            "icon": "calendar",
+            "label": "10:15 A booking is placed"
+          },
+          {
+            "icon": "doc",
+            "label": "17:00 Invoice goes out"
+          }
+        ]
+      },
+      {
+        "type": "bullets",
+        "title": "What ran without you",
+        "items": [
+          "Common questions answered",
+          "Booking details collected",
+          "Invoice sent after the job",
+          "Reminders sent on time"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "You did the work",
+        "body": "The system handled the first reply and the admin. You made the calls on the real jobs."
+      },
+      {
+        "type": "text",
+        "title": "Start with one flow",
+        "body": "Pick the message that costs you most. One working flow first, then the next."
+      }
+    ],
+    "end": {
+      "headline": "One day. Less admin. Same you.",
+      "sub": "Automation systems from R4,500 once off.",
+      "cta": "Comment SYSTEM"
+    }
+  }
+]
